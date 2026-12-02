@@ -1,0 +1,10 @@
+.env
+backend/.env
+backend/__pycache__/
+backend/.venv/
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/vector_store/*
+!backend/vector_store/.gitkeep
+frontend/node_modules/
+frontend/dist/
